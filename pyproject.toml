@@ -8,5 +8,8 @@ version = "0.1.0"
 description = "Learn to Become an AI Application Engineer"
 requires-python = ">=3.11"
 
+[tool.hatch.build.targets.wheel]
+packages = ["src/p0_foundation", "src/p1_llm_api", "src/p2_prompt_engineering", "src/p3_langchain", "src/p4_rag", "src/p5_vector_db", "src/p6_agent", "src/p7_langgraph", "src/p8_final_project"]
+
 [project.scripts]
 p0 = "p0_foundation.main:main"

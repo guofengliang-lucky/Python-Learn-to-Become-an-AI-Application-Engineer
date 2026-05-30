@@ -1,4 +1,4 @@
-# Learn-to-Become-an-AI-Application-Engineer
+# Python-Learn-to-Become-an-AI-Application-Engineer
 
 **按 Phase 渐进学习** — 每个 Phase 是 `src/` 下的独立包，从 p0 到 p8 逐步构建。
 

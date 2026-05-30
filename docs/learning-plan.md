@@ -1,6 +1,6 @@
 # 📚 AI 应用工程师 — 系统学习计划
 
-> 项目：Learn-to-Become-an-AI-Application-Engineer
+> 项目：Python-Learn-to-Become-an-AI-Application-Engineer
 > 技术栈：**Python 3.11+** + FastAPI + LangChain + LangGraph + ChromaDB
 > 目标：从零开始，系统性地掌握 AI 应用开发的八大核心技能
 

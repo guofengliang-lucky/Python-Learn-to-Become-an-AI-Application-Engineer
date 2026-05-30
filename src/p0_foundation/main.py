@@ -24,7 +24,7 @@ app = FastAPI(title=settings.app_name, version="0.1.0")
 @app.get("/")
 async def root():
     return {
-        "project": "Learn-to-Become-an-AI-Application-Engineer",
+        "project": "Python-Learn-to-Become-an-AI-Application-Engineer",
         "phase": "P0 - 项目基础搭建",
         "status": "running",
     }
