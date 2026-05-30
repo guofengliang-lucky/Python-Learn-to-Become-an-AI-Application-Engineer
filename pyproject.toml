@@ -1,0 +1,12 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-engineer"
+version = "0.1.0"
+description = "Learn to Become an AI Application Engineer"
+requires-python = ">=3.11"
+
+[project.scripts]
+p0 = "p0_foundation.main:main"
